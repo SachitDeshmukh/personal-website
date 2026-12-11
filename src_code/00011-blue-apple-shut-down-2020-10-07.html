@@ -1,21 +1,29 @@
+<meta page_type="article">
 <meta year="2020">
+<meta data_category="creative">
+<meta breadcrumb="Creative">
+<meta article_title="The Blue Apple">
+<meta article_subtitle="You continue reading after seeing color.">
+<meta date="2020-10-07">
+<meta author_s="Sachit Deshmukh">
+<meta read_time="5 mins left">
 
 <title>The Blue Apple</title>
 
 <link rel="stylesheet" href="/css/root.css">
 <link rel="stylesheet" href="/css/blog.css">
 
-<main class="article" data-cat="creative">
-    <div class="breadcrumb">Creative</div>
-    <h1>The Blue Apple</h1>
-    <p class="subtitle">You continue reading after seeing color.</p>
+<main class="article" data-cat="{{ data_category }}">
+    <div class="breadcrumb"> {{ breadcrumb }} </div>
+    <h1> {{ article_title }} </h1>
+    <p class="subtitle"> {{ article_subtitle }} </p>
 
-    <div class="meta">
-        <span>07 OCTOBER 2020</span>
-        <span>•</span>
-        <span>Sachit Deshmukh</span>
-        <span>•</span>
-        <span>5 mins left</span>
+    <div class="article_meta">
+        <span> {{ date }} </span>
+        <span> | </span>
+        <span> {{ author_s }} </span>
+        <span> | </span>
+        <span> {{ read_time }} </span>
     </div>
 
     <hr>
