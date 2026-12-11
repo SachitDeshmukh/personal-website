@@ -2,11 +2,9 @@
 
 import shutil
 
-
 # CONFIGURTION
 from config import *
-from extract import *
-from render_content import render_content
+from page import Page
 
 
 # COPYING STATIC
@@ -37,7 +35,8 @@ def build() -> None:
 
     # Render pages
     for src_path in src_files:
-        render_content(src_path)
+        page_instance = Page(src_path)
+        page_instance.create_page()
 
 
 if __name__ == "__main__":
