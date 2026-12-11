@@ -279,7 +279,7 @@ nav a:hover::after {
     letter-spacing: var(--letter-spacing-very-tight);
 }
 
-.meta {
+.article_meta {
     display: flex;
     gap: var(--space-075);
     font-family: var(--font-mono);

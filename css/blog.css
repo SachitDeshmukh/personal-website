@@ -59,7 +59,7 @@ h1 {
 }
 
 .subtitle,
-.meta,
+.article_meta,
 .breadcrumb,
 .citation {
     color: var(--ink-soft)
